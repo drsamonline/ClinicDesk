@@ -3,14 +3,13 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from flask import Flask, Response, jsonify, render_template, request
-
 from clinicdesk_store import (
     ClinicDeskRunner,
     LocalDeskStore,
     is_safe_arg,
     pick_folder_dialog,
 )
+from flask import Flask, Response, jsonify, render_template, request
 
 
 def create_app(
