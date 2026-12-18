@@ -1,0 +1,25 @@
+[package]
+name = "clinicdesk"
+version = "1.0.0"
+edition = "2021"
+description = "Universal offline Windows workstation pre-flight guard, SHA-256 delta backup vault, and session companion CLI"
+license = "MIT"
+
+[lib]
+name = "clinicdesk"
+path = "src/lib.rs"
+
+[[bin]]
+name = "clinicdesk"
+path = "src/main.rs"
+
+[[bin]]
+name = "ClinicDesk_GUI"
+path = "src/bin/clinicdesk_gui.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = "symbols"
+panic = "abort"
