@@ -1,7 +1,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="ClinicDesk: Offline-first, open source - no account, no telemetry." width="100%">
+  <img src="assets/readme/card.svg" alt="ClinicDesk: Universal Offline Workstation Pre-Flight Guard, SHA-256 Delta Backup Vault &amp; SQLite Desk Register 100% localhost-only Windows utility combining a zero-dependency Rust CLI (clinicdesk.exe) and zero-console Win10 Colourful Box Flask + SQLite GUI (ClinicDesk_GUI.exe)." width="100%">
 </p>
 <!-- visual:end -->
 <div align="center">
